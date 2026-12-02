@@ -53,7 +53,7 @@ I build reliable, scalable software — especially backend systems and web appli
 
 <!-- ![WaiAgPhyo's GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=WaiAgPhyo&show_icons=true&theme=tokyonight&hide_border=true) -->
 
-![Top Languages](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=WaiAgPhyo&layout=compact&theme=tokyonight&hide_border=true)
+<!-- ![Top Languages](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=WaiAgPhyo&layout=compact&theme=tokyonight&hide_border=true) -->
 
 ---
 
